@@ -4,8 +4,317 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Q2 Project</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        body{
+            font-family: 'Gill Sans MT';
+            padding-top: 110px;
+            text-align: center;
+        }
+
+        nav{
+            font-size: 20px;
+        }
+
+        p{
+        font-size: 20px;
+        }
+
+        .row{
+        display: flex;
+        flex-direction: row;
+        column-gap: 20px;
+        }
+
+        footer{
+        font-family: 'Gill Sans';
+        }
+
+
+        footer .row {
+        display: flex;
+        flex-direction: row;
+        column-gap: 20px;
+        }
+
+        #col{
+        background-color: rgb(255, 255, 255);
+        box-shadow: 0px 3px 6px rgba(0, 0, 1, 0.481);
+        border-radius: 10px;
+        padding: 20px;
+        }
+
+        #col img{
+            width: 200px; 
+            height: 300px; 
+            box-shadow:0px 3px 10px rgb(0, 0, 0.5); 
+            object-fit: cover;
+        }
+
+        #col3 img{
+            width: 300px; 
+            height: 200px; 
+            box-shadow: 0px 3px 10px rgb(0, 0, 0.5);
+        }
+
+        #campus img{
+            width: 350px; 
+            height: 200px; 
+            box-shadow:0px 3px 10px rgb(0, 0, 0.5); 
+            object-fit: cover;
+        }
+
+    </style>
+
 </head>
+
+
 <body>
     
+    <!--Navigation Bar-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href=""><img src="https://files.orangeapps.ph/disk001/School_Files/1/school-66/school_profile/1724046763-1128.png" alt="logo" style="height: 100px;"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mynavbar">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                    <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="#">Courses Offer</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="#">Contact Us</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="#">Enroll Now</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="#">About Group Members</a>
+                    </li>
+                </ul>
+            <form class="d-flex">
+                <button class="btn btn-primary btn-lg" type="button" style="font-size: large; margin-right: 30px;">My Portal</button>
+            </form>
+            </div>
+        </div>
+    </nav>
+
+    <!--Header Image-->
+    <header>
+        <div class="container-fluid m-0 p-0">
+            <div class="row">
+                <div class="col">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/053bbc8c-f68a-4a6f-ac1e-73adfc595e01/HOME+1+-+RAF08085.jpg" alt="homepicture" class="img-fluid w-100 h-90" style="object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <br><br>
+
+    <!--About-->
+    <div class="container" style="background-color: #f5eec8;">
+        <div class="row justify-content-center mb-4">
+            <div class="col-lg-8">
+            <br><br>
+             <h1 class="fw-bold" style="color: rgb(17, 92, 122);">O.B. Montessori Center</h1> 
+             <br>
+             <img src="Line.png" alt="line" id="line" class="justify-content-center" style="height: 40px; width: 1,653px;">
+             <br><br>
+             <p>At Operation Brotherhood Montessori Center, every child learns through Dr. Maria Montessori's hollistic approach. OBMC is a progressive pre-k to 12 co-educational school in which we blend tradition and innovation in preparation for the child's life.</p>
+             <p>Our mission is to prepare students in becoming the future leaders of the society. Explore our programs and discover the vibrant community of OBMC.</p>
+            </div>
+        </div>
+
+        <div class="row justify-content-center mb-5" style="padding-bottom: 40px;">
+            <div class="col-3" id="col3">
+                <img src="https://montessori-ami.org/sites/default/files/images/facts/maria-montessori-girl-bbc.jpg" alt="headimg" class="rounded-1">
+            </div>
+
+            <div class="col-3" id="col3">
+                <img src="https://understandingitaly.b-cdn.net/images/content/maria-montessori.jpg" alt="headimg" class="rounded-1">
+            </div>
+
+            <div class="col-3" id="col3">
+                <img src="https://images.squarespace-cdn.com/content/v1/51f1ba5de4b03517a1a03d38/d64b0e6c-8b00-4ee2-b92b-3d07f39c4aa7/blog+image+29Aug2022.jpg" alt="headimg" class="rounded-1">
+            </div>
+        </div>
+    </div>
+
+    <!--Courses Offer-->
+
+    <div class="container">
+    <h1 class="fw-bold mb-4" style="color: rgb(17, 92, 122);">Academic Programs</h1>
+    <img src="Line.png" alt="line" id="line" class="justify-content-center mb-4" style="height: 40px; width: 1,653px;">
+    <br>
+    <p>Join us to explore how our classrooms, creatively enhanced by the design team of NAZARENO / LICHAUCO, align with the educational philosophy and approach of Dr. Maria Montessori.</p>
+    <p>Every classroom features resources and areas that promote self-directed learning, teamwork, innovation, and practical experiences to create a setting where students can excel.</p>
+    </div>
+    
+    <div style="background-image: url('file:///C:/Users/Janna%20Patricia/Downloads/Untitled%20design.png'); background-repeat: no-repeat; background-size: cover; padding: 20px;">
+        <div class="container">
+            <div class="row justify-content-center mb-5 mt-5">
+                <div class="col-lg">
+                    <div class="row">
+                        <div class="col" id="col">
+                            <img class="rounded" src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/7023a10d-33fe-49d5-a92e-aab29bd6a9c1/RAF07800.JPG" alt="Casa">
+                            <br><br>
+                            <h4 style="color: rgb(17, 92, 122);">Casa</h4>
+                            <p class="fst-italic text-muted">Ages 1-3</p>
+                            <button class="btn btn-primary" type="button" style="font-size: large;">Inquire Now</button>
+                        </div>
+
+                    <div class="col" id="col">
+                            <img class="rounded" src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/e4178327-c19d-4d66-bf83-e45da3699a2f/PRIMARY+PROGRAM+2+-+RAF08178.JPG?format=2500w" alt="Primary">
+                            <br><br>
+                            <h4 style="color: rgb(17, 92, 122);">Primary</h4>
+                            <p class="fst-italic text-muted">Ages 6-8</p>
+                            <button class="btn btn-primary" type="button" style="font-size: large;">Inquire Now</button>
+                        </div>
+
+                    <div class="col" id="col">
+                            <img class="rounded" src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/65553d2a-3858-4495-b594-b5b6e1e94880/JAR_2755a.jpg?format=2500w" alt="Intermediate">
+                            <br><br>
+                            <h4 style="color: rgb(17, 92, 122);">Intermediate</h4>
+                            <p class="fst-italic text-muted">Ages 9-12</p>
+                            <button class="btn btn-primary" type="button" style="font-size: large;">Inquire Now</button>
+                        </div>
+
+                    <div class="col" id="col">
+                            <img class="rounded" src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/34c06703-4f10-4241-bd16-8680c9073ca9/OBMC-HS---REQUIREMENTS---AY-2024.jpg.jpg" alt="Junior">
+                            <br><br>
+                            <h4 style="color: rgb(17, 92, 122);">Junior High School</h4>
+                            <p class="fst-italic text-muted">Ages 13-16</p>
+                            <button class="btn btn-primary" type="button" style="font-size: large;">Inquire Now</button>
+                        </div>
+
+                    <div class="col" id="col">
+                            <img class="rounded" src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/5e670fdc-363a-4709-9fd5-3b4707226827/RAF09461.JPG?format=2500w" alt="Senior">
+                            <br><br>
+                            <h4 style="color: rgb(17, 92, 122);">Senior High School</h4>
+                            <p class="fst-italic text-muted">Ages 17-18</p>
+                            <button class="btn btn-primary" id="button" type="button" style="font-size: large;">Inquire Now</button>
+                        </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br><br>
+
+    <!--Campuses-->
+    <div class="container-fluid" style="background-color: #C3E8DD; padding: 20px;">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 mt-4">
+                <h1 class="fw-bold mb-4" style="color: rgb(17, 92, 122);">Campuses</h1>
+                <img src="Line.png" alt="line" id="line" class="justify-content-center mb-4" style="height: 40px; width: 1,653px;">
+                <br>
+                <p>Our campuses provides an accessible and high-quality Montessori nurturing environment to learn, create, and develop. Come and visit our campuses to discover what we can provide to the child and family.</p>
+                <br>
+            </div>
+        </div>
+
+        <div class="row justify-content-center mb-4">
+            <div class="col-3" id="campus">
+                <img class="rounded" src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/51bf9a1b-c4fc-42b1-abe6-945af52780da/OBMC+MONTESSORI+AN+1+-+AY+2026+FA.jpg" alt="Angeles">
+                <br><br>
+                <h4 class="fw-bold">Angeles</h4>
+            </div>
+
+            <div class="col-3" id="campus">
+                <img class="rounded" src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/9804865a-f6de-47d0-b463-c569491b9621/OBMC+MONTESSORI+FV+1+-+AY+2026+FA.jpg" alt="Fairview">
+                <br><br>
+                <h4 class="fw-bold">Fairview</h4>
+            </div>
+
+            <div class="col-3" id="campus">
+                <img class="rounded" src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/affba656-d015-4b96-a8ba-3ef5bbbc2c39/OBMC+MONTESSORI+GH+-+AY+2026+FA.jpg" alt="Greenhills">
+                <br><br>
+                <h4 class="fw-bold">Greenhills</h4>
+            </div>
+        </div>
+
+        <div class="row justify-content-center mb-3">
+            <div class="col-3" id="campus">
+                <img class="rounded" src="https://obmontessori.orangeapps.ph/landing/obmontessori/images/Las%20Pinas%20Facade.jpg" alt="LasPinas">
+                <br><br>
+                <h4 class="fw-bold">Las Piñas</h4>
+            </div>
+
+            <div class="col-3" id="campus">
+                <img class="rounded" src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/affba656-d015-4b96-a8ba-3ef5bbbc2c39/OBMC+MONTESSORI+GH+-+AY+2026+FA.jpg" alt="Greenhills">
+                <br><br>
+                <h4 class="fw-bold">Greenhills</h4>
+            </div>
+        </div>
+
+    </div>
+
+    <br><br>
+
+
+    <!--Footer-->
+    <footer class="container-fluid bg-dark text-light text-center" style="padding-bottom: 1.5rem; padding-top: 1.5rem;">
+        <div class="container">
+            <div class="row justify-content-between">
+                <div class="col">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhGWMliic2yX4A8KaM5AP99wxYDDubpMTUsDhyHWKdYmoUUNZZYomypEc&s=10" alt="obmclogo" class="img-fluid rounded-circle" style="max-width: 180px; box-shadow: 0px 3px 10px rgba(255, 255, 255, 0.421);">
+                </div>
+
+                <div class="col text-start">
+                <h3 class="h4 fw-bold mb-3 text-light">Location</h3>
+                <ul class="list-unstyled">
+                <li class="mb-2"><a href="#" class="text-light text-decoration-underline">Angeles City, Pampanga</a></li>
+                <li class="mb-2"><a href="#" class="text-light text-decoration-underline">Fairview, Quezon City</a></li>
+                <li class="mb-2"><a href="#" class="text-light text-decoration-underline">Greenhills, San Juan City</a></li>
+                <li class="mb-2"><a href="#" class="text-light text-decoration-underline">B.F. Homes, Las Piñas City</a></li>
+                <li class="mb-2"><a href="#" class="text-light text-decoration-underline">Sta. Ana, Manila City</a></li>
+                </ul>
+                </div>
+
+                <div class="col text-start">
+                <h3 class="h4 fw-bold mb-3 text-light">Contact</h3>
+                <p class="mb-2 text-light">+63 2 8722 9720 to 26</p>
+                <p class="mb-3">
+                <a href="mailto:info@obmontessori.edu.ph" class="text-light text-decoration-underline">info@obmontessori.edu.ph</a>
+                </p>
+                </div>
+
+                <div class="col text-start">
+                <h3 class="h4 fw-bold mb-3 text-light">Join Our Community</h3>
+                <input type="email" class="form-control" id="email" placeholder="Email Address" name="email" style="margin-bottom: 10px;">
+
+                <form class="d-flex">
+                <button class="btn btn-primary" type="button" style="font-size: large;">Subscribe</button>
+                </form>
+                </div>
+
+                <div class="w-100 border-secondary" style="border-style: solid; border-width: 2px;"></div>
+                <br>
+                <p>© 2026 O.B. Montessori Center Inc. All rights reserved.</p>
+
+        </div>
+        </div>
+    </footer>
+
+
 </body>
 </html>
+
+<!--References
+https://obmontessori.edu.ph/mockuphome-1
+Biography of Maria Montessori. (n.d.). Association Montessori Internationale. https://montessori-ami.org/resource-library/facts/biography-maria-montessori
+Italy, U. (2025, December 31). Maria Montessori. Understanding Italy. https://www.understandingitaly.com/maria-montessori.html
+https://obmontessori.edu.ph/angeles60th
+https://obmontessori.edu.ph/fairview60th
+https://obmontessori.edu.ph/greenhills60th
+https://obmontessori.edu.ph/laspinas60th
+https://obmontessori.edu.ph/staana60th
+https://obmontessori.edu.ph/programs60th
