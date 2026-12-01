@@ -8,15 +8,17 @@
 
     <style>
         body {
-            font-family: 'Gill Sans';
-            margin: 0;
-            padding: 20px;
+            font-family: 'Gill Sans MT';
             background-color: rgb(199, 213, 230);
+            padding-top: 130px;
+            background-image: url('https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/7d2741fe-599e-48c1-9474-4649114f02fb/OBMC+Primary+classroom+2.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
         }
         .container1 {
             display: block;
             margin: 30px auto;
-            width: 600px;
+            width: 800px;
             max-width: 100%;
             box-sizing: border-box;
         }
@@ -50,6 +52,22 @@
         .card-5 {
             background-color: #9EC1B6;
         }
+
+        footer{
+            font-family: 'Gill Sans';
+            font-size: 20px;
+        }
+
+        footer .row {
+            display: flex;
+            flex-direction: row;
+            column-gap: 20px;
+        }
+
+        nav{
+            font-size: 20px;
+        }
+
     </style>
 
 </head>
@@ -57,64 +75,146 @@
 
 <body>
 
+    <!--Navigation Bar-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href=""><img src="https://files.orangeapps.ph/disk001/School_Files/1/school-66/school_profile/1724046763-1128.png" alt="logo" style="height: 100px;"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mynavbar">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                    <a class="nav-link" href="index.html" target="_self">Home</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="page2.html" target="_self">Courses Offer</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="page3.html" target="_self">Contact Us</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="page4.html" target="_self">Enroll Now</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="page5.html" target="_self">About Group Members</a>
+                    </li>
+                </ul>
+            <form class="d-flex">
+                <a href="https://obmontessori.orangeapps.ph/landing/obmontessori/" target="_blank" class="btn btn-primary btn-lg" type="button" style="font-size: large; margin-right: 30px;">My Portal</a>
+            </form>
+            </div>
+        </div>
+    </nav>
+
+
     <div class="container1">
-        <div class="program-card card-1">
+        <div class="program-card card-1" id="casa">
             <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/92735a00-c408-472d-8bd6-73c26ca8a95a/CASA+PROGRAM+2+-+20240226_121149.jpg?format=2500w" alt="Casa Program">
-            <h3 class="text-center fw-bold">Casa Program</h3>
-            <br>
-            <p>Pre-Kindergarten • Ages 3-5</p>
-            <p class="text-secondary">Nurtures curiosity, independence, hand-brain coordination via hands-on Montessori materials and a prepared environment. </p>
-            <a href="https://obmontessori.edu.ph/casa" target="_blank" class="btn btn-info btn-sm me-2">View More</a>
-            <a href="file:///C:/Users/suhme/Downloads/ICT%20Q2/SKILLS%20TEST/index.html" class="btn btn-warning btn-sm">Register Now</a>
+            <h3 class="text-center fw-bold mt-4">Casa Program</h3>
+            <h5 class="fst-italic mb-3">Pre-Kindergarten • Ages 3-5</h5>
+            <h5 class="mb-3">Nurtures curiosity, independence, hand-brain coordination via hands-on Montessori materials and a prepared environment. </h5>
+            <a href="https://obmontessori.edu.ph/casa" target="_blank" class="btn btn-info btn-outline-light btn-lg me-2">View More</a>
+            <a href="https://obmfairviewsis.orangeapps.ph/ob/admission" class="btn btn-warning btn-outline-light btn-lg">Register Now</a>
         </div>
 
-        <br><br>
+        <br>
 
-        <div class="program-card card-2">
+        <div class="program-card card-2" id="primary">
             <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/a248ce13-24ca-4d30-9c98-763e301e2240/PRIMARY+PROGRAM+3+-+RAF08012.JPG?format=2500w" alt="Primary Program">
-            <h3 class="text-center fw-bold">Primary Program</h3>
-            <br>
-            <p>Grades 1-6 • Ages 6-8</p>
-            <p class="text-secondary">Establishes the main foundational knowledge on literature, numbers, independence, and self confidence via conceptual and tactile learning.</p>
-            <a href="https://obmontessori.edu.ph/primary" target="_blank" class="btn btn-info btn-sm me-2">View More</a>
-            <a href="file:///C:/Users/suhme/Downloads/ICT%20Q2/SKILLS%20TEST/index.html" class="btn btn-warning btn-sm">Register Now</a>
+            <h3 class="text-center fw-bold mt-4">Primary Program</h3>
+            <h5 class="fst-italic mb-3">Grades 1-6 • Ages 6-8</h5>
+            <h5 class="mb-3">Establishes the main foundational knowledge on literature, numbers, independence, and self confidence via conceptual and tactile learning.</h5>
+            <a href="https://obmontessori.edu.ph/primary" target="_blank" class="btn btn-info btn-outline-light btn-lg me-2">View More</a>
+            <a href="https://obmfairviewsis.orangeapps.ph/ob/admission" class="btn btn-warning btn-outline-light btn-lg">Register Now</a>
         </div>
 
-        <br><br>
+        <br>
 
-        <div class="program-card card-3">
+        <div class="program-card card-3" id="intermed">
             <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/fc22b3a2-63f7-4bcf-9c46-36547a62b42d/RAF08473.JPG?format=2500w" alt="Intermediate Program">
-            <h3 class="text-center fw-bold">Intermediate Program</h3>
-            <br>
-            <p>Grades 4-6 • Ages 9-12</p>
-            <p class="text-secondary">Deepens the mastery of academics, creativity, teamwork, camaraderie, independence, and initiative through science, history, and collaboration.</p>
-            <a href="https://obmontessori.edu.ph/intermediate" target="_blank" class="btn btn-info btn-sm  me-2">View More</a>
-            <a href="file:///C:/Users/suhme/Downloads/ICT%20Q2/SKILLS%20TEST/index.html" class="btn btn-warning btn-sm">Register Now</a>
+            <h3 class="text-center fw-bold mt-4">Intermediate Program</h3>
+            <h5 class="fst-italic mb-3">Grades 4-6 • Ages 9-12</h5>
+            <h5 class="mb-3">Deepens the mastery of academics, creativity, teamwork, camaraderie, independence, and initiative through science, history, and collaboration.</h5>
+            <a href="https://obmontessori.edu.ph/intermediate" target="_blank" class="btn btn-info btn-outline-light btn-lg me-2">View More</a>
+            <a href="https://obmfairviewsis.orangeapps.ph/ob/admission" class="btn btn-warning btn-outline-light btn-lg">Register Now</a>
         </div>
 
-        <br><br>
+        <br>
 
-        <div class="program-card card-4">
+        <div class="program-card card-4" id="jhs">
             <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/f65adff8-265c-4593-9c1a-d9aac46e2edb/RAF09180.JPG?format=2500w" alt="Junior High">
-            <h3 class="text-center fw-bold">Junior High</h3>
-            <br>
-            <p>Grades 7-10 • Ages 13-16</p>
-            <p class="text-secondary">Sharpens critical thinking, self-awareness, communication, reasoning, and problem-solving with the incorporation of global and local disciplines.</p>
-            <a href="https://obmontessori.edu.ph/junior-high-school" target="_blank" class="btn btn-info btn-sm me-2">View More</a>
-            <a href="file:///C:/Users/suhme/Downloads/ICT%20Q2/SKILLS%20TEST/index.html" class="btn btn-warning btn-sm">Register Now</a>
+            <h3 class="text-center fw-bold mt-4">Junior High School</h3>
+            <h5 class="fst-italic mb-3">Grades 7-10 • Ages 13-16</h5>
+            <h5 class="mb-3">Sharpens critical thinking, self-awareness, communication, reasoning, and problem-solving with the incorporation of global and local disciplines.</h5>
+            <a href="https://obmontessori.edu.ph/junior-high-school" target="_blank" class="btn btn-info btn-outline-light btn-lg me-2">View More</a>
+            <a href="https://obmfairviewsis.orangeapps.ph/ob/admission" class="btn btn-warning btn-outline-light btn-lg">Register Now</a>
         </div>
 
-        <br><br>
+        <br>
 
-        <div class="program-card card-5">
+        <div class="program-card card-5" id="shs">
             <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/0bd933b3-baff-49ad-a136-becbc219422a/JAR_3796a.jpg?format=2500w" alt="Senior High">
-            <h3 class="text-center fw-bold">Senior High</h3>
-            <br>
-            <p>Grades 11-12 • Ages 17-18</p>
-            <p  class="text-secondary">Prepares students for future local and international universities through flexible curriculum GAS Plus (General Academic Strand Plus) Curriculum.</p>
-            <a href="https://obmontessori.edu.ph/senior-high-school" target="_blank" class="btn btn-info btn-sm me-2">View More</a>
-            <a href="file:///C:/Users/suhme/Downloads/ICT%20Q2/SKILLS%20TEST/index.html" class="btn btn-warning btn-sm">Register Now</a>
+            <h3 class="text-center fw-bold mt-4">Senior High School</h3>
+            <h5 class="fst-italic mb-3">Grades 11-12 • Ages 17-18</h5>
+            <h5 class="mb-3">Prepares students for future local and international universities through flexible curriculum GAS Plus (General Academic Strand Plus) Curriculum.</h5>
+            <a href="https://obmontessori.edu.ph/senior-high-school" target="_blank" class="btn btn-info btn-outline-light btn-lg me-2">View More</a>
+            <a href="https://obmfairviewsis.orangeapps.ph/ob/admission" class="btn btn-warning btn-outline-light btn-lg">Register Now</a>
         </div>
+        </div>
+
+    <!--Footer-->
+    <footer class="container-fluid bg-dark text-light text-center" style="padding-bottom: 1.5rem; padding-top: 1.5rem;">
+        <div class="container">
+            <div class="row justify-content-between">
+                <div class="col">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhGWMliic2yX4A8KaM5AP99wxYDDubpMTUsDhyHWKdYmoUUNZZYomypEc&s=10" alt="obmclogo" class="img-fluid rounded-circle" style="max-width: 180px; box-shadow: 0px 3px 10px rgba(255, 255, 255, 0.421);">
+                </div>
+
+                <div class="col text-start">
+                <h3 class="h4 fw-bold mb-3 text-light">Location</h3>
+                <ul class="list-unstyled">
+                <li class="mb-2"><a href="https://obmontessori.edu.ph/angeles60th" target="_blank" class="text-light text-decoration-underline">Angeles City, Pampanga</a></li>
+                <li class="mb-2"><a href="https://obmontessori.edu.ph/fairview60th" target="_blank" class="text-light text-decoration-underline">Fairview, Quezon City</a></li>
+                <li class="mb-2"><a href="https://obmontessori.edu.ph/greenhills60th" target="_blank" class="text-light text-decoration-underline">Greenhills, San Juan City</a></li>
+                <li class="mb-2"><a href="https://obmontessori.edu.ph/laspinas60th" target="_blank" class="text-light text-decoration-underline">B.F. Homes, Las Piñas City</a></li>
+                <li class="mb-2"><a href="https://obmontessori.edu.ph/staana60th" target="_blank" class="text-light text-decoration-underline">Sta. Ana, Manila City</a></li>
+                </ul>
+                </div>
+
+                <div class="col text-start">
+                <h3 class="h4 fw-bold mb-3 text-light">Contact</h3>
+                <p class="mb-2 text-light">+63 2 8722 9720 to 26</p>
+                <p class="mb-3">
+                <a href="mailto:info@obmontessori.edu.ph" class="text-light text-decoration-underline">info@obmontessori.edu.ph</a>
+                </p>
+                </div>
+
+                <div class="col text-start">
+                <h3 class="h4 fw-bold mb-3 text-light">Join Our Community</h3>
+                <input type="email" class="form-control" id="email" placeholder="Email Address" name="email" style="margin-bottom: 10px;">
+
+                <form class="d-flex">
+                <button class="btn btn-primary" type="submit" style="font-size: large;">Subscribe</button>
+                </form>
+                </div>
+
+                <div class="w-100 border-secondary" style="border-style: solid; border-width: 2px;"></div>
+                <br>
+                <p>© 2026 O.B. Montessori Center Inc. All rights reserved.</p>
+        </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
+
+<!--References
+O.B. Montessori Center. (2026). Casa. https://obmontessori.edu.ph/casa
+O.B. Montessori Center. (2026). Grade school intermediate. https://obmontessori.edu.ph/intermediate
+O.B. Montessori Center. (2026). Grade school primary. https://obmontessori.edu.ph/primary
+O.B. Montessori Center. (2026). Junior high school. https://obmontessori.edu.ph/junior-high-school
+O.B. Montessori Center. (2026). O.B. Montessori Center. https://obmontessori.edu.ph
+O.B. Montessori Center. (2026). Senior high school. https://obmontessori.edu.ph/senior-high-school
